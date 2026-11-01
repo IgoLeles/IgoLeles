@@ -5,7 +5,7 @@
 <h1 align="center">Igo Leles Quaresma</h1>
 
 <p align="center">
-  <strong>Full Stack Developer | Salesforce | QA Automation | DevSecOps | Cloud & Cybersecurity</strong>
+  <strong>Full Stack Developer | Salesforce | Application Support | Cybersecurity</strong>
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@
 
 <p align="center">
   <a href="https://igoleles.github.io/portfolio/">Portfolio</a> •
+  <a href="https://igoleles.github.io/portfolio/curriculo.html">Resume</a> •
   <a href="https://www.linkedin.com/in/igoquaresma/">LinkedIn</a> •
   <a href="https://github.com/IgoLeles">GitHub</a> •
   <a href="https://www.salesforce.com/trailblazer/igoquaresma">Trailblazer</a> •
@@ -31,11 +32,11 @@
 
 ## About me
 
-Full Stack Developer with experience in corporate application development, system integrations, REST APIs, and cloud infrastructure.
+Full Stack Developer and systems analyst with experience in corporate applications, integrations, REST APIs, application support, and cloud infrastructure.
 
-I am currently focused on the Salesforce ecosystem, building skills in Apex, Salesforce Flow, Lightning Web Components, Agentforce, Data Cloud, and business process automation.
+My career began close to the people who use technology, working with support, incident analysis, and the daily operation of systems. This foundation informs my development work and helps me turn needs into practical solutions.
 
-My background combines software development, quality engineering, cybersecurity, and solution architecture, giving me a broad view of security, scalability, and value delivery in corporate environments.
+Within the Salesforce ecosystem, I build skills through training programs and projects involving Apex, Flow, Lightning Web Components, Agentforce, Data Cloud, and automation. My Cybersecurity degree broadens this perspective toward data protection, investigation, and application reliability.
 
 ---
 
@@ -75,15 +76,21 @@ My background combines software development, quality engineering, cybersecurity,
 
 ## Highlights
 
-- Agentblazer Champion 2026
-- Salesforce Developer Core - OSF Digital
-- BALF360 - Salesforce Training Program
-- Salesforce Specialist Training - Sottelli
-- Copado Certified Copado AI
-- Flosum Certified Professional
-- Flosum Certified Expert
+- Copado Certified Copado Data 360 — certification issued on November 1, 2026
+- Copado Certified Agentia Advanced — certification issued on October 28, 2026
+- Copado Certified Copado AI — certification issued on July 18, 2026
+- Flosum Certified Professional and Flosum Certified Expert — certifications valid through September 21, 2027
+- OSF Academy — OSF Digital Salesforce Developer Core training program
+- BALF360 — Operação Vértice Salesforce training program
+- Salesforce Training — Sottelli
+- Agentblazer Champion 2026 — Salesforce Trailhead learning recognition
+- 1 Million Prompters — prompt engineering training by the Dubai Future Foundation
 - Certified Online Fraud Prevention Specialist (COFPS) - Hack & Fix
 - Member of the IDCiber Public Committee
+
+> OSF Digital, BALF360, and Sottelli are training programs, not official Salesforce certifications.
+
+[View full resume](https://igoleles.github.io/portfolio/curriculo.html)
 
 ---
 
@@ -105,7 +112,7 @@ My background combines software development, quality engineering, cybersecurity,
 
 ## Quality, testing, and continuous delivery
 
-The portfolio currently includes **26 automated scenarios**: 19 component, integration, API, and data tests, plus 7 end-to-end browser tests.
+The portfolio currently includes **28 automated scenarios**: 21 component, integration, API, and data tests, plus 7 end-to-end browser tests.
 
 - Quality Gate with reproducible installation, dependency audit, tests, and production build.
 - GitHub Pages deployment only after the complete workflow is approved.
@@ -128,6 +135,9 @@ QA case studies: [Task List](https://igoleles.github.io/portfolio/index.html#/pr
   <a href="https://igoleles.github.io/portfolio/">
     <img alt="Online portfolio" src="https://img.shields.io/badge/Portfolio-Online%20website-F5B400?style=for-the-badge&logo=githubpages&logoColor=111111" />
   </a>
+  <a href="https://igoleles.github.io/portfolio/curriculo.html">
+    <img alt="Full resume" src="https://img.shields.io/badge/Resume-View-0A66C2?style=for-the-badge&logo=readme&logoColor=white" />
+  </a>
 </p>
 
 My GitHub brings together studies, portfolio projects, training exercises, and practical experiments related to full stack development, Salesforce, automation, integrations, AppSec, and defensive security.
@@ -144,5 +154,8 @@ I am open to remote opportunities, international roles, and positions focused on
   </a>
   <a href="https://igoleles.github.io/portfolio/">
     <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-igoleles.github.io-F5B400?style=for-the-badge&logo=githubpages&logoColor=111111" />
+  </a>
+  <a href="https://igoleles.github.io/portfolio/curriculo.html">
+    <img alt="Resume" src="https://img.shields.io/badge/Resume-Full-0A66C2?style=for-the-badge&logo=readme&logoColor=white" />
   </a>
 </p>
