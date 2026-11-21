@@ -5,7 +5,7 @@
 <h1 align="center">Igo Leles Quaresma</h1>
 
 <p align="center">
-  <strong>Full Stack Developer | Salesforce | Application Support | Cybersecurity</strong>
+  <strong>Salesforce Developer | Full Stack | Application Support | Cybersecurity</strong>
 </p>
 
 <p align="center">
@@ -32,17 +32,19 @@
 
 ## About me
 
-Full Stack Developer and systems analyst with experience in corporate applications, integrations, REST APIs, application support, and cloud infrastructure.
+Salesforce Developer at **Inetum**, with nearly 20 years in IT — from support and infrastructure to full stack development — and a degree in Cyber Defense.
 
-My career began close to the people who use technology, working with support, incident analysis, and the daily operation of systems. This foundation informs my development work and helps me turn needs into practical solutions.
+I build and maintain Salesforce solutions with Apex, Triggers, Flows, LWC, and Experience Cloud, in service processes such as Case, Omni-Channel, and Entitlements. Before that, I worked on the Petrobras Well Management project through Solutic Group, with Angular, Node.js, JWT, and AWS.
 
-Within the Salesforce ecosystem, I build skills through training programs and projects involving Apex, Flow, Lightning Web Components, Agentforce, Data Cloud, and automation. My Cybersecurity degree broadens this perspective toward data protection, investigation, and application reliability.
+My career started in support and incident analysis, which makes me look at every delivery from the side of the people who use it and the people who maintain it. My security background guides my work on permissions, sharing, and access governance in Salesforce.
 
 ---
 
 ## Current focus
 
-- Salesforce Development: Apex, Flow, LWC, SOQL, and SOSL
+- Salesforce Development: Apex, Triggers, Flow, LWC, SOQL, and SOSL
+- Service Cloud and Experience Cloud: Case, Omni-Channel, Entitlements, and portals
+- Salesforce DevOps with Copado and Flosum
 - Agentforce, Generative AI, and intelligent automation
 - Data Cloud: DLO, DMO, and data harmonization
 - REST APIs, integrations, and JWT authentication
@@ -50,7 +52,6 @@ Within the Salesforce ecosystem, I build skills through training programs and pr
 - AWS: S3, CloudFront, and IAM
 - Software quality and test automation with Vitest, Testing Library, and Playwright
 - Information Security, DevSecOps, and agile best practices
-- Introductory COBOL studies focused on legacy systems, modernization, and integrations
 
 ---
 
@@ -140,13 +141,13 @@ QA case studies: [Task List](https://igoleles.github.io/portfolio/index.html#/pr
   </a>
 </p>
 
-My GitHub brings together studies, portfolio projects, training exercises, and practical experiments related to full stack development, Salesforce, automation, integrations, AppSec, and defensive security.
+My GitHub brings together studies, portfolio projects, training exercises, and practical experiments related to Salesforce, full stack development, automation, integrations, AppSec, and defensive security.
 
 ---
 
 ## Let's connect
 
-I am open to remote opportunities, international roles, and positions focused on Salesforce, full stack development, integrations, and security.
+Open to conversations about Salesforce, AppSec, and Agentforce, including projects with remote and international teams.
 
 <p>
   <a href="https://www.linkedin.com/in/igoquaresma/">
