@@ -32,11 +32,11 @@
 
 ## About me
 
-Salesforce Developer at **Inetum**, with nearly 20 years in IT — from support and infrastructure to full stack development — and a degree in Cyber Defense.
+Salesforce Developer with nearly 20 years in IT, from support and infrastructure to full stack development, and a degree in Cyber Defense.
 
 I build and maintain Salesforce solutions with Apex, Triggers, Flows, LWC, and Experience Cloud, in service processes such as Case, Omni-Channel, and Entitlements. Before that, I worked on the Petrobras Well Management project through Solutic Group, with Angular, Node.js, JWT, and AWS.
 
-My career started in support and incident analysis, which makes me look at every delivery from the side of the people who use it and the people who maintain it. My security background guides my work on permissions, sharing, and access governance in Salesforce.
+My career started in support and incident analysis, so I look at every delivery from the point of view of the people who use it and the people who maintain it. My security background guides my work on permissions, sharing, and access governance in Salesforce.
 
 ---
 
@@ -77,16 +77,16 @@ My career started in support and incident analysis, which makes me look at every
 
 ## Highlights
 
-- Copado Certified Copado Data 360 — certification issued on November 1, 2026
-- Copado Certified Agentia Advanced — certification issued on October 28, 2026
-- Copado Certified Copado AI — certification issued on July 18, 2026
-- Flosum Certified Professional and Flosum Certified Expert — certifications valid through September 21, 2027
-- OSF Academy — OSF Digital Salesforce Developer Core training program
-- BALF360 — Operação Vértice Salesforce training program
-- Salesforce Training — Sottelli
-- Agentblazer Champion 2026 — Salesforce Trailhead learning recognition
-- 1 Million Prompters — prompt engineering training by the Dubai Future Foundation
-- Certified Online Fraud Prevention Specialist (COFPS) - Hack & Fix
+- Copado Certified Copado Data 360: issued November 1, 2026
+- Copado Certified Agentia Advanced: issued October 28, 2026
+- Copado Certified Copado AI: issued July 18, 2026
+- Flosum Certified Professional and Flosum Certified Expert: valid through September 21, 2027
+- OSF Academy: OSF Digital Salesforce Developer Core training program
+- BALF360: Operação Vértice Salesforce training program
+- Salesforce training by Sottelli
+- Agentblazer Champion 2026: Salesforce Trailhead learning recognition
+- 1 Million Prompters: prompt engineering training by the Dubai Future Foundation
+- Certified Online Fraud Prevention Specialist (COFPS), by Hack & Fix
 - Member of the IDCiber Public Committee
 
 > OSF Digital, BALF360, and Sottelli are training programs, not official Salesforce certifications.
@@ -141,13 +141,13 @@ QA case studies: [Task List](https://igoleles.github.io/portfolio/index.html#/pr
   </a>
 </p>
 
-My GitHub brings together studies, portfolio projects, training exercises, and practical experiments related to Salesforce, full stack development, automation, integrations, AppSec, and defensive security.
+This is where I keep my studies, portfolio projects, training exercises, and experiments in Salesforce, full stack development, automation, integrations, AppSec, and defensive security.
 
 ---
 
 ## Let's connect
 
-Open to conversations about Salesforce, AppSec, and Agentforce, including projects with remote and international teams.
+Have a project or a role in mind? I am open to conversations about Salesforce, AppSec, Agentforce, and software development, including with remote and international teams.
 
 <p>
   <a href="https://www.linkedin.com/in/igoquaresma/">

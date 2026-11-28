@@ -32,7 +32,7 @@
 
 ## Sobre mim
 
-Salesforce Developer na **Inetum**, com quase 20 anos em TI — do suporte e infraestrutura ao desenvolvimento full stack — e formação em Defesa Cibernética.
+Salesforce Developer com quase 20 anos em TI, do suporte e da infraestrutura ao desenvolvimento full stack, e formação em Defesa Cibernética.
 
 Hoje desenvolvo e sustento soluções Salesforce com Apex, Triggers, Flows, LWC e Experience Cloud, em processos de atendimento como Case, Omni-Channel e Entitlements. Antes, atuei no projeto Petrobras Well Management pela Solutic Group, com Angular, Node.js, JWT e AWS.
 
@@ -77,16 +77,16 @@ Minha trajetória começou no suporte e na análise de incidentes, o que me faz 
 
 ## Destaques
 
-- Copado Certified Copado Data 360 — certificação emitida em 01/11/2026
-- Copado Certified Agentia Advanced — certificação emitida em 28/10/2026
-- Copado Certified Copado AI — certificação emitida em 18/07/2026
-- Flosum Certified Professional e Flosum Certified Expert — certificações válidas até 21/09/2027
-- OSF Academy — programa Salesforce Developer Core da OSF Digital
-- BALF360 — programa de formação Salesforce da Operação Vértice
-- Formação Salesforce — Sottelli
-- Agentblazer Champion 2026 — reconhecimento de aprendizagem no Salesforce Trailhead
-- 1 Million Prompters — formação em engenharia de prompts da Dubai Future Foundation
-- Certified Online Fraud Prevention Specialist (COFPS) - Hack & Fix
+- Copado Certified Copado Data 360: certificação emitida em 01/11/2026
+- Copado Certified Agentia Advanced: certificação emitida em 28/10/2026
+- Copado Certified Copado AI: certificação emitida em 18/07/2026
+- Flosum Certified Professional e Flosum Certified Expert: certificações válidas até 21/09/2027
+- OSF Academy: programa Salesforce Developer Core da OSF Digital
+- BALF360: programa de formação Salesforce da Operação Vértice
+- Formação Salesforce pela Sottelli
+- Agentblazer Champion 2026: reconhecimento de aprendizagem no Salesforce Trailhead
+- 1 Million Prompters: formação em engenharia de prompts da Dubai Future Foundation
+- Certified Online Fraud Prevention Specialist (COFPS), pela Hack & Fix
 - Participação no Comitê Público do IDCiber
 
 > OSF Digital, BALF360 e Sottelli são programas de formação e não certificações oficiais Salesforce.
@@ -141,13 +141,13 @@ Cases de QA: [Lista de Tarefas](https://igoleles.github.io/portfolio/index.html#
   </a>
 </p>
 
-Meu GitHub reúne estudos, projetos de portfólio, exercícios de formação e experimentos práticos ligados a Salesforce, desenvolvimento full stack, automação, integrações, AppSec e segurança defensiva.
+Aqui estão meus estudos, projetos de portfólio, exercícios de formação e experimentos em Salesforce, desenvolvimento full stack, automação, integrações, AppSec e segurança defensiva.
 
 ---
 
 ## Vamos conversar
 
-Aberto a conversas sobre Salesforce, AppSec e Agentforce, incluindo projetos com equipes remotas e internacionais.
+Tem um projeto ou uma vaga em mente? Estou aberto a conversas sobre Salesforce, AppSec, Agentforce e desenvolvimento, inclusive com equipes remotas e internacionais.
 
 <p>
   <a href="https://www.linkedin.com/in/igoquaresma/">
